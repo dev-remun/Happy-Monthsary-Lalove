@@ -1,0 +1,20 @@
+    body {
+        margin: 0;
+        padding: 0;
+        background: #000;
+    }
+
+    p {
+        font-size: 10px;
+        line-height: 12px;
+        text-align: justify;
+        background: url("real-solo.jfif");
+        background-attachment: fixed;
+        -webkit-background-size: auto;
+        background-size: auto;
+        background-repeat: no-repeat;
+        background-position: center;
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: rgba(255, 255, 255, 0);
+    }
+
